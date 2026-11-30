@@ -799,7 +799,7 @@ if ( ! class_exists( 'Redux_Typography', false ) ) {
 					}
 				}
 
-				echo '<p data-preview-size="' . esc_attr( $in_use ) . '" class="clear ' . esc_attr( $this->field['id'] ) . '_previewer typography-preview" style="' . esc_attr( $style ) . '">' . esc_html( $g_text ) . '</p>';
+				echo '<p data-preview-size="' . esc_attr( $in_use ) . '" class="clear ' . esc_attr( $this->field['id'] ) . '_previewer typography-preview" style="' . esc_attr( $style ) . '">' .  $g_text  . '</p>';
 
 				if ( $this->field['text-shadow'] ) {
 
@@ -935,7 +935,7 @@ if ( ! class_exists( 'Redux_Typography', false ) ) {
 
 			wp_enqueue_script(
 				'redux-field-typography',
-				Redux_Core::$url . "inc/fields/typography/redux-typography$min.js",
+				Redux_Core::$url . "inc/fields/typography/redux-typography.js",
 				$dep_array,
 				$this->timestamp,
 				true

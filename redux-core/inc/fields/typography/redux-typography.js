@@ -905,7 +905,7 @@
 				{
 					'font-weight': style,
 					'text-align': align,
-					'font-family': family + ', sans-serif',
+					'font-family': family +  ', ' + familyBackup,
 					'padding-top': marginTop + marginTopUnit,
 					'padding-bottom': marginBottom + marginBottomUnit
 				}
