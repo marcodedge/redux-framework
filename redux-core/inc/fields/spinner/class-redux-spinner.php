@@ -22,7 +22,7 @@ if ( ! class_exists( 'Redux_Spinner', false ) ) {
 		public function set_defaults() {
 			$params = array(
 				'min'     => 0,
-				'max'     => 1,
+				'max'     => 999,
 				'step'    => 1,
 				'default' => '',
 				'edit'    => true,
