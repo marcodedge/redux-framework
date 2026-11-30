@@ -6,7 +6,6 @@
  *
  * Plugin Name:         Redux Framework
  * Plugin URI:          https://wordpress.org/plugins/redux-framework
- * GitHub URI:          reduxframework/redux-framework
  * Description:         Build better sites in WordPress fast!
  * Version:             4.5.19
  * Update URI:          https://gitlab.com/mfranceschini/redux-framework
