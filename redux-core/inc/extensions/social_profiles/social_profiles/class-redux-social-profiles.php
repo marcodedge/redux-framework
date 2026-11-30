@@ -317,7 +317,7 @@ if ( ! class_exists( 'Redux_Social_Profiles' ) ) {
 					}
 
 					if ( $arr['enabled'] ) { // phpcs:ignore Generic.CodeAnalysis.EmptyStatement
-						Redux_Functions_Ex::enqueue_font_awesome();
+						//Redux_Functions_Ex::enqueue_font_awesome();
 					}
 				}
 			}
