@@ -1115,7 +1115,8 @@ if ( ! class_exists( 'Redux_Page_Render', false ) ) {
 
 							$sections[ $next_k ]['class'] = $sections[ $next_k ]['class'] ?? '';
 							$section[ $next_k ]['class']  = $section[ $next_k ]['class'] ?? $sections[ $next_k ]['class'];
-							if(Redux_Helpers::current_user_can($sections[ $next_k ]['permissions'])) {
+							$section_permissions = $sections[ $next_k ]['permissions'] ?? $core->args['page_permissions'] ?? 'manage_options';
+							if(Redux_Helpers::current_user_can($section_permissions)) {
 								$string .= '<li id="' . esc_attr($next_k . $suffix) . '_section_group_li" class="redux-group-tab-link-li ' . esc_attr($hide_sub) . esc_attr($section[$next_k]['class']) . ($icon ? ' hasIcon' : '') . '">';
 								$string .= '<a href="javascript:void(0);" id="' . esc_attr($next_k . $suffix) . '_section_group_li_a" class="redux-group-tab-link-a" data-key="' . esc_attr($next_k) . '" data-rel="' . esc_attr($next_k . $suffix) . '">' . $icon . '<span class="group_title">' . wp_kses_post($sections[$next_k]['title']) . '</span></a>';
 								$string .= '</li>';
