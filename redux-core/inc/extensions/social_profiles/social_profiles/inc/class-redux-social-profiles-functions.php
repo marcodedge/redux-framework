@@ -323,7 +323,7 @@ if ( ! class_exists( 'Redux_Social_Profiles_Functions' ) ) {
 					$background = 'transparent';
 				}
 
-				$inline = 'style="color:' . esc_attr( $color ) . ';background:' . esc_attr( $background ) . ';"';
+				$inline = 'style="color:' . esc_attr( $color ) . ';background-color:' . esc_attr( $background ) . ';"';
 			} else {
 				$inline = '';
 			}

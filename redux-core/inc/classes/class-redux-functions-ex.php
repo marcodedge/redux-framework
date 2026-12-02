@@ -34,19 +34,19 @@ if ( ! class_exists( 'Redux_Functions_Ex', false ) ) {
 		 * @return void
 		 */
 		public static function enqueue_font_awesome() {
-//			wp_enqueue_style(
-//				'font-awesome',
-//				Redux_Core::$url . 'assets/font-awesome/css/all' . Redux_Functions::is_min() . '.css',
-//				array(),
-//				'6.5.2'
-//			);
-//
-//			wp_enqueue_style(
-//				'font-awesome-4-shims',
-//				Redux_Core::$url . 'assets/font-awesome/css/v4-shims' . Redux_Functions::is_min() . '.css',
-//				array(),
-//				'6.5.2'
-//			);
+			wp_enqueue_style(
+				'font-awesome',
+				Redux_Core::$url . 'assets/font-awesome/css/all' . Redux_Functions::is_min() . '.css',
+				array(),
+				'6.5.2'
+			);
+
+			wp_enqueue_style(
+				'font-awesome-4-shims',
+				Redux_Core::$url . 'assets/font-awesome/css/v4-shims' . Redux_Functions::is_min() . '.css',
+				array(),
+				'6.5.2'
+			);
 		}
 
 		/**
